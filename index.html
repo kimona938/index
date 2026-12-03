@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Zadania!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Zadania!</h1>
+
+        <form>
+            <input type="text" id="pole" placeholder="Wpisz zadanie...">
+            <button type="button" id="przycisk">Dodaj +</button>
+        </form>
+
+        <p id="licznik"></p>
+
+        <div class="kolumny">
+            <section class="kolumna do-zrobienia">
+                <h2>Do roboty</h2>
+                <ul id="niewykonane"></ul>
+            </section>
+            <section class="kolumna zrobione">
+                <h2>Załatwione</h2>
+                <ul id="wykonane"></ul>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
